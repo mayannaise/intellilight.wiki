@@ -2,6 +2,6 @@
 
 * [Part 1: Welcome](https://github.com/Mayannaise/intellilight/wiki/IntelliLight-(Adaptive-Smart-Bulb-Controller):-Part-1-%E2%80%90-Welcome)
 * [Part 2: Project Schedule](https://github.com/Mayannaise/intellilight/wiki/IntelliLight-(Adaptive-Smart-Bulb-Controller):-Part-2-%E2%80%90-Project-Schedule)
-* [Part 3: Initial Research](https://github.com/Mayannaise/intellilight/wiki/IntelliLight-(Adaptive-Smart-Bulb-Controller):-Part-3---Initial-Research)
+* [Part 3: Initial Research](https://github.com/Mayannaise/intellilight/wiki/IntelliLight-(Adaptive-Smart-Bulb-Controller):-Part-3-%E2%80%90-Initial-Research)
 * [Part 4: Unboxing and Evaluation of the Kit](https://github.com/Mayannaise/intellilight/wiki/IntelliLight-(Adaptive-Smart-Bulb-Controller):-Part-4---Unboxing-and-Evaluation-of-the-Kit)
 * [Part 5: Sensor Integration]()
