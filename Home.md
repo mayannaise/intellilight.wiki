@@ -1,1 +1,4 @@
-Welcome to the intellilight wiki!
+# IntelliLight (Adaptive SmartBulb Controller) Blogs
+
+* [Part 1: Welcome](https://github.com/Mayannaise/intellilight/wiki/IntelliLight-(Adaptive-Smart-Bulb-Controller):-Part-1-%E2%80%90-Welcome)
+* [Part 2: ]()
