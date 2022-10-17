@@ -1,3 +1,5 @@
+<p align=right>24<sup>th</sup> September 2022</p>
+
 # Recap
 
 This is my fourth blog for the [Summer of Sensors Design Challenge](https://community.element14.com/challenges-projects/design-challenges/summer-of-sensors-design-challenge) under the catagory Exploration Station. In previous blogs I have introduced the project idea, laid out my goals and objectives, proposed a project shedule, and summarised some initial research.
@@ -8,7 +10,7 @@ Yesterday I received my kit and today I've been testing it out, so for today's b
 
 # Evaluation Video
 
-https://youtube.com/watch?v=TIo-dCgGsXY
+<a href="https://www.youtube.com/embed/TIo-dCgGsXY">Video Link</a>
 
 # Coming Next...
 
