@@ -1,3 +1,5 @@
+<p align=right>6<sup>th</sup> September 2022</p>
+
 # Recap
 
 In my previous blog, I introduced my project idea for the [Summer of Sensors Design Challenge](https://community.element14.com/challenges-projects/design-challenges/summer-of-sensors-design-challenge).
