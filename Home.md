@@ -7,4 +7,5 @@
 * [Part 5: Sensor Integration]()
 * [Part 6: Gesture Board Integration]()
 * [Part 7: Smartbulb Integration]()
-* [Part 8: 3D Printed Box]()
+* [Part 8: 3D Printed Case]()
+* [Part 9: Finishing Touches]()
