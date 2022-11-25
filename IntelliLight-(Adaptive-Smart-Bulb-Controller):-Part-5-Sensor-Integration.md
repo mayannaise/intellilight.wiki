@@ -1,3 +1,5 @@
+<p align=right>12<sup>th</sup> October 2022</p>
+
 # Recap
 
 For those of you joining the show late, welcome aboard! For those of you returning for a 5th time, wow, thank you!
