@@ -8,6 +8,6 @@ Date | Blog Title
 24<sup>th</sup> September 2022 | [Part 4: Unboxing and Evaluation of the Kit](https://github.com/Mayannaise/intellilight/wiki/IntelliLight-(Adaptive-Smart-Bulb-Controller):-Part-4---Unboxing-and-Evaluation-of-the-Kit)
 12<sup>th</sup> October 2022 | [Part 5: Sensor Integration](https://github.com/Mayannaise/intellilight/wiki/IntelliLight-(Adaptive-Smart-Bulb-Controller):-Part-5-Sensor-Integration)
 19<sup>th</sup> October 2022 | [Part 6: Gesture Board Integration](https://github.com/Mayannaise/intellilight/wiki/IntelliLight-(Adaptive-Smart-Bulb-Controller):-Part-6-%E2%80%90-Gesture-Board-Integration)
-2022 | [Part 7: Smartbulb Integration]()
+3<sup>rd</sup> November 2022 | [Part 7: Smartbulb Integration](https://github.com/Mayannaise/intellilight/wiki/IntelliLight-(Adaptive-Smart-Bulb-Controller):-Part-7-%E2%80%90-Smart-Bulb-Integration)
 7<sup>th</sup> November 2022 | [Part 8: 3D Printed Case](https://github.com/Mayannaise/intellilight/wiki/IntelliLight-(Adaptive-Smart-Bulb-Controller):-Part-8-%E2%80%90-3D-Printed-Case)
 2022 | [Part 9: Finishing Touches]()
