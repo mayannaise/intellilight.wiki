@@ -6,6 +6,6 @@
 * [Part 4: Unboxing and Evaluation of the Kit](https://github.com/Mayannaise/intellilight/wiki/IntelliLight-(Adaptive-Smart-Bulb-Controller):-Part-4---Unboxing-and-Evaluation-of-the-Kit)
 * [Part 5: Sensor Integration]()
 * [Part 6: Gesture Board Integration]()
-* [Part 7: Smartbulb Integration]()
+* [Part 7: Smartbulb Integration](https://github.com/Mayannaise/intellilight/wiki/IntelliLight-(Adaptive-Smart-Bulb-Controller):-Part-8-%E2%80%90-3D-Printed-Case)
 * [Part 8: 3D Printed Case]()
 * [Part 9: Finishing Touches]()
