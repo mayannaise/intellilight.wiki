@@ -112,13 +112,13 @@ So looking at these figures, the best power saving option is "hibernation". Howe
 
 _The ESP32 datasheet indicates that the processor can be woken out of a deep sleep using an external event._
 
-The ESP-IDF API reference manual documents this feature very simply here. Basically, the trigger pin needs to be setup and then the ESP can be put into deep sleep mode using the call: `esp_deep_sleep_start()`. The trigger pin must be one of the RTC pins. These are highlighted in cyan in the image below:
+The ESP-IDF API reference manual documents this feature very simply [here](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/sleep_modes.html#external-wakeup-ext0). Basically, the trigger pin needs to be setup and then the ESP can be put into deep sleep mode using the call: `esp_deep_sleep_start()`. The trigger pin must be one of the RTC pins. These are highlighted in cyan in the image below:
 
 ![image](https://user-images.githubusercontent.com/10053986/204108631-ce3a3c7b-d740-4fbd-a6b0-c5ba8d8c380c.png)
 
 _One of the RTC pins can be used for as an external trigger to wake the ESP out of deep sleep mode._
 
-So I selected RTC_GPIO11 and connected it to the INT pin on the VCNL4035 gesture board. Then I made a few modifications to the SW to:
+The only RTC GPIO pin that should not be used is `GPIO_0/RTC_GPIO_10` as that is connected to the reset button and serves a special purpose, so I selected `RTC_GPIO10` and connected it to the `INT` pin on the VCNL4035 gesture board. Then I made a few modifications to the SW to:
 
 * configure the interrupt pin
 * enter deep sleep mode after turning the smartbulb off
@@ -143,10 +143,10 @@ Since I am only interested in the high threshold, I only need to set the `PS_THD
 
 In summary, the changes required are:
 
-* Connect the INT pin on the VCNL4035 board to RTC_GPIO11 on the ESP32
-* Enable the proximity interrupt (PS_CONF2 . PS_INT = 1)
-* Set the high threshold (PS_THDH = 60)
-* Enable ext0 interrupt on the ESP32 and configure it to use RTC_GPIO11
+* Connect the `INT` pin on the VCNL4035 board to `RTC_GPIO10` on the ESP32
+* Enable the proximity interrupt (`PS_CONF2.PS_INT` = `1`)
+* Set the high threshold (`PS_THDH` = `60`)
+* Enable ext0 interrupt on the ESP32 and configure it to use `RTC_GPIO10`
 * Enter deep-sleep mode after turning the smartbulb off
 
 Additionally there is a interrupt readback register which can be used to readback the expected value of the interrupt. This will be highly useful for debugging, so I also added a fucntion to read this register.
