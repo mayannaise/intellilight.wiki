@@ -203,9 +203,9 @@ ESP32 | 1 | The microcontroller of the system to read the sensors and control th
 Single-sided copper stripboard | 1 | To assemble the electronic components
 2kOhm resistor 5% tolerance | 2 | I2C pull up resistors
 Multistrand wire | 2m | To connect the sensor boards to the ESP32
-3D printed case | 1 | CAD model available here: https://cad.onshape.com/documents/65e0d44c337152f0fd34c1bb
+3D printed case | 1 | CAD model available here:<br>https://cad.onshape.com/documents/65e0d44c337152f0fd34c1bb
 Micro USB cable | 1 | For powering the ESP32
-Software to run on the ESP32 | 1 | All source code available here: https://github.com/Mayannaise/intellilight
+Software to run on the ESP32 | 1 | All source code available here:<br>https://github.com/Mayannaise/intellilight
 
 # Demonstration
 
