@@ -197,9 +197,8 @@ This is the final BOM for this project:
 
 Part | Qty | Notes
 ---|---|---
-Vishay VEML3328 | 1 | Colour sensor to control the smartbulb colour <br> RGB LED for status indication (supplied as part of the challenger's kit)
-Vishay VCNL4035 | 1 | Proximity sensor to turn the smartbulb on and off <br>Ambient light sensor to control the brightness of the smartbulb
-(supplied as part of the challenger's kit)
+Vishay VEML3328 | 1 | Colour sensor to control the smartbulb colour <br> RGB LED for status indication<br>(supplied as part of the challenger's kit)
+Vishay VCNL4035 | 1 | Proximity sensor to turn the smartbulb on and off <br>Ambient light sensor to control the brightness of the smartbulb<br>(supplied as part of the challenger's kit)
 ESP32 | 1 | The microcontroller of the system to read the sensors and control the smartbulb
 Single-sided copper stripboard | 1 | To assemble the electronic components
 2kOhm resistor 5% tolerance | 2 | I2C pull up resistors
