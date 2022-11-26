@@ -118,7 +118,7 @@ The ESP-IDF API reference manual documents this feature very simply [here](https
 
 _One of the RTC pins can be used for as an external trigger to wake the ESP out of deep sleep mode._
 
-The only RTC GPIO pin that should not be used is `GPIO_0/RTC_GPIO_10` as that is connected to the reset button and serves a special purpose, so I selected `RTC_GPIO10` and connected it to the `INT` pin on the VCNL4035 gesture board. Then I made a few modifications to the SW to:
+The only RTC GPIO pin that should not be used is `GPIO_0/RTC_GPIO_11` as that is connected to the reset button and serves a special purpose, so I selected `RTC_GPIO10` and connected it to the `INT` pin on the VCNL4035 gesture board. Then I made a few modifications to the SW to:
 
 * configure the interrupt pin
 * enter deep sleep mode after turning the smartbulb off
