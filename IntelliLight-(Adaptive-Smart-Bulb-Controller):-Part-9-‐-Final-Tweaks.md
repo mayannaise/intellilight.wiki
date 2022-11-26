@@ -211,6 +211,8 @@ Software to run on the ESP32 | 1 | All source code available here: https://githu
 
 The project is now finished and fully working, so I wanted to record a video to show you all. This proved much more difficult in practice - trying to capture the laptop, the sensor box, the lamp and me all in the same frame, so I apologise in advance for the poor quality, however, I hope that it is able to give you a little bit of a view of the system operating:
 
+[Video demonstration](https://youtu.be/jP2tcak4kNE)
+
 # Conclusion
 
 So today the competition ends. It's been a fun and educational journey for me and hope that it has been interesting for some of my readers too. Many thanks again to Element14 and Vishay for sponsoring this project.
